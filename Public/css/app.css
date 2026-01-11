@@ -1,0 +1,149 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     background: #111;
+     font-family: Arial, sans-serif;
+ }
+
+ 
+ .carousel {
+     width: 90%;
+     max-width: 900px;
+     margin: 50px auto;
+     position: relative;
+     overflow: hidden;
+     border-radius: 12px;
+ }
+
+ .carousel-track {
+     display: flex;
+     transition: transform 0.6s ease;
+ }
+
+ .slide {
+     min-width: 100%;
+     position: relative;
+ }
+
+ .slide img {
+     width: 100%;
+     display: block;
+     cursor: pointer;
+ }
+
+ /* BUTTON INSIDE SLIDE */
+ .open-modal {
+     position: absolute;
+     bottom: 40px;
+     left: 50%;
+     transform: translateX(-50%);
+     padding: 8px 18px;
+     border-radius: 20px;
+     border: none;
+     background: rgba(0, 0, 0, 0.75);
+     color: white;
+     font-size: 14px;
+     cursor: pointer;
+ }
+
+ .open-modal:hover {
+     background: black;
+ }
+
+
+ .control {
+     position: absolute;
+     top: 50%;
+     transform: translateY(-50%);
+     background: rgba(0, 0, 0, 0.6);
+     color: white;
+     border: none;
+     font-size: 30px;
+     padding: 10px 15px;
+     cursor: pointer;
+     z-index: 5;
+ }
+
+ .prev {
+     left: 10px;
+ }
+
+ .next {
+     right: 10px;
+ }
+
+
+ .indicators {
+     position: absolute;
+     bottom: 10px;
+     width: 100%;
+     text-align: center;
+ }
+
+ .dot {
+     display: inline-block;
+     width: 10px;
+     height: 10px;
+     background: gray;
+     border-radius: 50%;
+     margin: 0 5px;
+     cursor: pointer;
+ }
+
+ .dot.active {
+     background: white;
+ }
+
+
+ .modal {
+     position: fixed;
+     inset: 0;
+     background: rgba(0, 0, 0, 0.7);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     opacity: 0;
+     pointer-events: none;
+     transition: 0.3s;
+ }
+
+ .modal.active {
+     opacity: 1;
+     pointer-events: all;
+ }
+
+ .modal-content {
+     background: #222;
+     padding: 20px;
+     width: 90%;
+     max-width: 500px;
+     border-radius: 10px;
+     text-align: center;
+     color: white;
+     transform: scale(0.8);
+     transition: 0.3s;
+ }
+
+ .modal.active .modal-content {
+     transform: scale(1);
+ }
+
+ .modal-content img {
+     width: 100%;
+     margin-bottom: 10px;
+     border-radius: 8px;
+ }
+
+ #closeModal {
+     margin-top: 10px;
+     padding: 8px 14px;
+     border: none;
+     background: crimson;
+     color: white;
+     cursor: pointer;
+     border-radius: 6px;
+ }

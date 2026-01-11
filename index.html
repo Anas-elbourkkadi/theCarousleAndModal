@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Public/css/app.css">
+</head>
+
+<body>
+
+    <div class="carousel">
+
+        <div class="carousel-track">
+
+            <div class="slide">
+                <img src="./Public/images/Screenshot from 2025-07-25 22-04-20.png" >
+
+                <button class="open-modal" data-title="github" data-description="this is github."
+                    data-image="./Public/images/Screenshot from 2025-07-25 22-04-20.png">
+                    View Details
+                </button>
+            </div>
+
+            <div class="slide">
+                <img src="./Public/images/Screenshot from 2025-09-15 16-46-42.png" >
+
+                <button class="open-modal" data-title="example" data-description="this is example."
+                    data-image="./Public/images/Screenshot from 2025-09-15 16-46-42.png">
+                    View Details
+                </button>
+            </div>
+
+            <div class="slide">
+                <img src="./Public/images/Screenshot from 2025-09-15 16-50-09.png">
+
+                <button class="open-modal" data-title="react" data-description="this is react example"
+                    data-image="./Public/images/Screenshot from 2025-09-15 16-46-42.png">
+                    View Details
+                </button>
+            </div>
+
+        </div>
+
+       
+        <button class="control prev">❮</button>
+        <button class="control next">❯</button>
+
+        
+        <div class="indicators">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </div>
+
+    
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <img id="modal-img">
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+            <button id="closeModal">Close</button>
+        </div>
+    </div>
+
+    <script src="./Public/Js/app.js"></script>
+</body>
+
+</html>
